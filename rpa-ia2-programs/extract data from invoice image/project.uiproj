@@ -1,0 +1,6 @@
+{
+  "Name": "extract data from invoice image",
+  "ProjectType": "Process",
+  "Description": "Blank Process",
+  "MainFile": "Main.xaml"
+}

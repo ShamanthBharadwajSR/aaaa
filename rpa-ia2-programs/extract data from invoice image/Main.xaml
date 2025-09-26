@@ -1,0 +1,245 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="Main" VisualBasic.Settings="{x:Null}" sap2010:WorkflowViewState.IdRef="ActivityBuilder_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Drawing;assembly=System.Drawing.Common" xmlns:sd1="clr-namespace:System.Drawing;assembly=System.Drawing.Primitives" xmlns:sd2="clr-namespace:System.Data;assembly=System.Data.Common" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Platform.SyncObjects</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>UiPath.UIAutomationNext.Models</x:String>
+      <x:String>System.Security</x:String>
+      <x:String>UiPath.Vision.OCR</x:String>
+      <x:String>UiPath.OCR.Contracts</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>UiPath.OCR.Activities</x:String>
+      <x:String>UiPath.OCR.Contracts.Activities</x:String>
+      <x:String>UiPath.Core.Activities.OCR.Engines</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+      <x:String>System.Xml.Serialization</x:String>
+      <x:String>UiPath.Platform.ResourceHandling</x:String>
+      <x:String>UiPath.CSV.Activities</x:String>
+      <x:String>UiPath.CSV</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>PresentationCore</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Runtime.InteropServices</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Core</AssemblyReference>
+      <AssemblyReference>UiPath.Vision.Core</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Contracts</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>System.Reflection.MetadataLoadContext</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.Linq.Async</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>System.Private.Xml</AssemblyReference>
+      <AssemblyReference>System.Data.SqlClient</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Excel</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities.Design</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="Main Sequence" sap:VirtualizedContainerService.HintSize="793,1993.5" sap2010:WorkflowViewState.IdRef="Sequence_2">
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <ui:SendHotkey ClickBeforeTyping="{x:Null}" DelayBefore="{x:Null}" DelayBetweenKeys="{x:Null}" DelayMS="{x:Null}" EmptyField="{x:Null}" SendWindowMessages="{x:Null}" SpecialKey="{x:Null}" Activate="True" DisplayName="Send Hotkey" sap:VirtualizedContainerService.HintSize="502,168" sap2010:WorkflowViewState.IdRef="SendHotkey_1" Key="r" KeyModifiers="Win">
+      <ui:SendHotkey.Target>
+        <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Selector="{x:Null}" Id="54d2df8c-0427-4e37-9bc5-715610b978e1">
+          <ui:Target.TimeoutMS>
+            <InArgument x:TypeArguments="x:Int32" />
+          </ui:Target.TimeoutMS>
+          <ui:Target.WaitForReady>
+            <InArgument x:TypeArguments="ui:WaitForReady" />
+          </ui:Target.WaitForReady>
+        </ui:Target>
+      </ui:SendHotkey.Target>
+    </ui:SendHotkey>
+    <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Run" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="502,1802.5" sap2010:WorkflowViewState.IdRef="NApplicationCard_2" ScopeGuid="ed34124e-b264-4f4a-90ae-1b8e99f21fa9" Version="V2">
+      <uix:NApplicationCard.Body>
+        <ActivityAction x:TypeArguments="x:Object">
+          <ActivityAction.Argument>
+            <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+          </ActivityAction.Argument>
+          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="468,1509.5" sap2010:WorkflowViewState.IdRef="Sequence_3">
+            <Sequence.Variables>
+              <Variable x:TypeArguments="x:String" Name="invoice_no" />
+              <Variable x:TypeArguments="x:String" Name="order" />
+              <Variable x:TypeArguments="sd2:DataTable" Name="dt" />
+            </Sequence.Variables>
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" ClipboardMode="Never" DisplayName="Type Into '&amp;Open'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="434,291" sap2010:WorkflowViewState.IdRef="NTypeInto_1" ScopeIdentifier="ed34124e-b264-4f4a-90ae-1b8e99f21fa9" Text="C:\Users\shama\Downloads\1724953_12070.jpg" Version="V5">
+              <uix:NTypeInto.Target>
+                <uix:TargetAnchorable CVScreenId="6dea3908-47f4-4432-8846-2af809ef6740" ContentHash="Zhldaodj4EijwL-h7Ml8Rw" CvElementArea="128, 203, 598, 49" CvType="InputBox" DesignTimeRectangle="136, 212, 549, 34" ElementType="InputBox" FuzzySelectorArgument="&lt;wnd ctrlid='12298' matching:ctrlid='fuzzy' fuzzylevel:ctrlid='0.0' /&gt;&lt;wnd ctrlid='1001' matching:ctrlid='fuzzy' fuzzylevel:ctrlid='0.0' /&gt;" Guid="6080a9e3-e97e-4ea0-84d9-461636c9dd68" InformativeScreenshot="cd22ea56a4515df807f7aba315cdcf66.png" IsResponsive="True" Reference="Z7ncIDesWE6t7q1lLVZb_A/PAqwc2kVYEKYCO82A_B00A" ScopeSelectorArgument="&lt;wnd app='explorer.exe' cls='#32770' title='Run' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                      <uix:Target CVScreenId="6dea3908-47f4-4432-8846-2af809ef6740" CvTextArea="33, 220, 68, 28" CvTextArgument="Open:" CvType="Text" DesignTimeRectangle="36, 214, 91, 40" ElementType="Text" FuzzySelectorArgument="&lt;wnd ctrlid='12305' title='&amp;amp;Open:' matching:ctrlid='fuzzy' fuzzylevel:ctrlid='0.0' matching:title='fuzzy' fuzzylevel:title='0.0' check:text='&amp;amp;Open:' /&gt;" Guid="ac2ce724-64c4-413a-b3e8-efb24e1406be" SearchSteps="FuzzySelector, CV" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NTypeInto.Target>
+              <uix:NTypeInto.VerifyOptions>
+                <uix:VerifyExecutionTypeIntoOptions DisplayName="{x:Null}" Mode="Appears">
+                  <uix:VerifyExecutionTypeIntoOptions.Retry>
+                    <InArgument x:TypeArguments="x:Boolean" />
+                  </uix:VerifyExecutionTypeIntoOptions.Retry>
+                  <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                    <InArgument x:TypeArguments="x:Double" />
+                  </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                </uix:VerifyExecutionTypeIntoOptions>
+              </uix:NTypeInto.VerifyOptions>
+            </uix:NTypeInto>
+            <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DisplayName="Keyboard Shortcuts" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="434,250" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_2" Shortcuts="[d(hk)][k(enter)][u(hk)]" Version="V5">
+              <uix:NKeyboardShortcuts.VerifyOptions>
+                <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                  <uix:VerifyExecutionOptions.Retry>
+                    <InArgument x:TypeArguments="x:Boolean" />
+                  </uix:VerifyExecutionOptions.Retry>
+                  <uix:VerifyExecutionOptions.Timeout>
+                    <InArgument x:TypeArguments="x:Double" />
+                  </uix:VerifyExecutionOptions.Timeout>
+                </uix:VerifyExecutionOptions>
+              </uix:NKeyboardShortcuts.VerifyOptions>
+            </uix:NKeyboardShortcuts>
+            <ui:GetOCRText WordsInfo="{x:Null}" DisplayName="Get OCR Text 'Microsoft.UI.Content.De...'" sap:VirtualizedContainerService.HintSize="434,204" sap2010:WorkflowViewState.IdRef="GetOCRText_1">
+              <ui:GetOCRText.OCREngine>
+                <ActivityFunc x:TypeArguments="sd:Image, scg:IEnumerable(scg:KeyValuePair(sd1:Rectangle, x:String))">
+                  <ActivityFunc.Argument>
+                    <DelegateInArgument x:TypeArguments="sd:Image" Name="Image" />
+                  </ActivityFunc.Argument>
+                  <ui:GoogleOCR AllowedCharacters="{x:Null}" DeniedCharacters="{x:Null}" FilterRegion="{x:Null}" Invert="{x:Null}" Language="{x:Null}" Output="{x:Null}" PredictionId="{x:Null}" Profile="{x:Null}" Scale="{x:Null}" Text="{x:Null}" ComputeSkewAngle="False" DisplayName="Tesseract OCR" ExtractWords="False" sap:VirtualizedContainerService.HintSize="300,25" sap2010:WorkflowViewState.IdRef="GoogleOCR_1" Image="[Image]" NoopExecution="False" />
+                </ActivityFunc>
+              </ui:GetOCRText.OCREngine>
+              <ui:GetOCRText.Target>
+                <ui:Target Element="{x:Null}" Id="27554cf4-3ba1-4d3f-9069-1c61ea4928b7" InformativeScreenshot="751856fd32be961cdfb220fea8d9ed4a" Selector="&lt;wnd app='photos.exe' appid='Microsoft.Windows.Photos_8wekyb3d8bbwe!App' title='1724953_12070.jpg' /&gt;&lt;wnd cls='Microsoft.UI.Content.DesktopChildSiteBridge' /&gt;">
+                  <ui:Target.ClippingRegion>
+                    <ui:Region Rectangle="574, 178, 183, 36" />
+                  </ui:Target.ClippingRegion>
+                  <ui:Target.TimeoutMS>
+                    <InArgument x:TypeArguments="x:Int32" />
+                  </ui:Target.TimeoutMS>
+                  <ui:Target.WaitForReady>
+                    <InArgument x:TypeArguments="ui:WaitForReady" />
+                  </ui:Target.WaitForReady>
+                </ui:Target>
+              </ui:GetOCRText.Target>
+              <ui:GetOCRText.Text>
+                <OutArgument x:TypeArguments="x:String">[invoice_no]</OutArgument>
+              </ui:GetOCRText.Text>
+            </ui:GetOCRText>
+            <ui:GetOCRText WordsInfo="{x:Null}" DisplayName="Get OCR Text 'Microsoft.UI.Content.De...'" sap:VirtualizedContainerService.HintSize="434,204" sap2010:WorkflowViewState.IdRef="GetOCRText_2">
+              <ui:GetOCRText.OCREngine>
+                <ActivityFunc x:TypeArguments="sd:Image, scg:IEnumerable(scg:KeyValuePair(sd1:Rectangle, x:String))">
+                  <ActivityFunc.Argument>
+                    <DelegateInArgument x:TypeArguments="sd:Image" Name="Image" />
+                  </ActivityFunc.Argument>
+                  <ui:GoogleOCR AllowedCharacters="{x:Null}" DeniedCharacters="{x:Null}" FilterRegion="{x:Null}" Invert="{x:Null}" Language="{x:Null}" Output="{x:Null}" PredictionId="{x:Null}" Profile="{x:Null}" Scale="{x:Null}" Text="{x:Null}" ComputeSkewAngle="False" DisplayName="Tesseract OCR" ExtractWords="False" sap:VirtualizedContainerService.HintSize="300,25" sap2010:WorkflowViewState.IdRef="GoogleOCR_2" Image="[Image]" NoopExecution="False" />
+                </ActivityFunc>
+              </ui:GetOCRText.OCREngine>
+              <ui:GetOCRText.Target>
+                <ui:Target Element="{x:Null}" Id="ff09b064-2632-4c63-a823-a9c143978562" InformativeScreenshot="1607dee2d6a053174e1ed1de5c50c1e8" Selector="&lt;wnd app='photos.exe' appid='Microsoft.Windows.Photos_8wekyb3d8bbwe!App' title='1724953_12070.jpg' /&gt;&lt;wnd cls='Microsoft.UI.Content.DesktopChildSiteBridge' /&gt;">
+                  <ui:Target.ClippingRegion>
+                    <ui:Region Rectangle="296, 178, 169, 69" />
+                  </ui:Target.ClippingRegion>
+                  <ui:Target.TimeoutMS>
+                    <InArgument x:TypeArguments="x:Int32" />
+                  </ui:Target.TimeoutMS>
+                  <ui:Target.WaitForReady>
+                    <InArgument x:TypeArguments="ui:WaitForReady" />
+                  </ui:Target.WaitForReady>
+                </ui:Target>
+              </ui:GetOCRText.Target>
+              <ui:GetOCRText.Text>
+                <OutArgument x:TypeArguments="x:String">[order]</OutArgument>
+              </ui:GetOCRText.Text>
+            </ui:GetOCRText>
+            <ui:BuildDataTable DataTable="[dt]" DisplayName="Build Data Table" sap:VirtualizedContainerService.HintSize="434,92" sap2010:WorkflowViewState.IdRef="BuildDataTable_1" TableInfo="&lt;NewDataSet&gt;&#xA;  &lt;xs:schema id=&quot;NewDataSet&quot; xmlns=&quot;&quot; xmlns:xs=&quot;http://www.w3.org/2001/XMLSchema&quot; xmlns:msdata=&quot;urn:schemas-microsoft-com:xml-msdata&quot;&gt;&#xA;    &lt;xs:element name=&quot;NewDataSet&quot; msdata:IsDataSet=&quot;true&quot; msdata:MainDataTable=&quot;TableName&quot; msdata:UseCurrentLocale=&quot;true&quot;&gt;&#xA;      &lt;xs:complexType&gt;&#xA;        &lt;xs:choice minOccurs=&quot;0&quot; maxOccurs=&quot;unbounded&quot;&gt;&#xA;          &lt;xs:element name=&quot;TableName&quot;&gt;&#xA;            &lt;xs:complexType&gt;&#xA;              &lt;xs:sequence&gt;&#xA;                &lt;xs:element name=&quot;invoiceno&quot; msdata:Caption=&quot;&quot; minOccurs=&quot;0&quot;&gt;&#xA;                  &lt;xs:simpleType&gt;&#xA;                    &lt;xs:restriction base=&quot;xs:string&quot;&gt;&#xA;                      &lt;xs:maxLength value=&quot;100&quot; /&gt;&#xA;                    &lt;/xs:restriction&gt;&#xA;                  &lt;/xs:simpleType&gt;&#xA;                &lt;/xs:element&gt;&#xA;                &lt;xs:element name=&quot;order&quot; msdata:Caption=&quot;&quot; type=&quot;xs:string&quot; minOccurs=&quot;0&quot; /&gt;&#xA;              &lt;/xs:sequence&gt;&#xA;            &lt;/xs:complexType&gt;&#xA;          &lt;/xs:element&gt;&#xA;        &lt;/xs:choice&gt;&#xA;      &lt;/xs:complexType&gt;&#xA;    &lt;/xs:element&gt;&#xA;  &lt;/xs:schema&gt;&#xA;&lt;/NewDataSet&gt;" />
+            <ui:AddDataRow DataRow="{x:Null}" ArrayRow="[{invoice_no, order}]" DataTable="[dt]" DisplayName="Add Data Row" sap:VirtualizedContainerService.HintSize="434,222.5" sap2010:WorkflowViewState.IdRef="AddDataRow_1" />
+            <ui:WriteCsvFile AddHeaders="True" DataTable="[dt]" Delimitator="Comma" DisplayName="Write CSV" FilePath="C:\Users\shama\OneDrive\Documents\UiPath\extract data from invoice image\invoice.csv" sap:VirtualizedContainerService.HintSize="434,184" sap2010:WorkflowViewState.IdRef="WriteCsvFile_1" ShouldQuote="True" />
+          </Sequence>
+        </ActivityAction>
+      </uix:NApplicationCard.Body>
+      <uix:NApplicationCard.TargetApp>
+        <uix:TargetApp Area="13, 1353, 764, 443" ContentHash="PinicL8BD0q8A4DnqpBI0w" FilePath="C:\Windows\explorer.exe" IconBase64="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" InformativeScreenshot="0ef5fe7d4c8b5ad26c02cd9fcd454373.png" Reference="Z7ncIDesWE6t7q1lLVZb_A/cLL2_k89g0WaQXBARzSR2g" Selector="&lt;wnd app='explorer.exe' cls='#32770' title='Run' /&gt;" Version="V2" />
+      </uix:NApplicationCard.TargetApp>
+    </uix:NApplicationCard>
+  </Sequence>
+</Activity>

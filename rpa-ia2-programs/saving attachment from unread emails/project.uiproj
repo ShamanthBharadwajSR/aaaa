@@ -1,0 +1,6 @@
+{
+  "Name": "saving attachment from unread emails",
+  "ProjectType": "Process",
+  "Description": "Blank Process",
+  "MainFile": "Main.xaml"
+}
